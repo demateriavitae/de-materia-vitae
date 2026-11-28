@@ -113,9 +113,10 @@ def main():
             print(f"   Recommendation: {interaction['recommendation']}")
             print()
     else:
-        print("✅ No known interactions found between these substances.")
+        print(f"None of the {len(load_interactions())} listed interactions matched these substances.")
         print()
-        print("Note: This does NOT guarantee safety. The database may not be exhaustive.")
+        print("The list only covers the manual's substances against some drugs.")
+        print("This does NOT mean the combination is safe.")
         print("Always consult a pharmacist or physician for your specific medication list.")
 
     print("=" * 70)
